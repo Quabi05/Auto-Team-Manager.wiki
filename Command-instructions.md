@@ -4,7 +4,7 @@ _You may wanted to see full logic of commands that exist in the mod. If so, go h
 ### Instructions in numbered order:
 
 ### 1. /atm game [...]
-- **start** - Starts the game. If game was innactive it wont be started with this command. Behaviour of the mod after running this command depends on what game start mode is choosen. How to change game start mode you'll see in [5 par](https://github.com/Quabi05/Auto-Team-Manager/wiki/Command-instructions/_edit#5-atm-config-).
+- **start** - Starts the game. If game was innactive it wont be started with this command. Behaviour of the mod after running this command depends on what game start mode is choosen. How to change game start mode you'll see in [5 par](https://github.com/Quabi05/Auto-Team-Manager/wiki/Command-instructions#5-atm-config-).
 - **status** - Checks the status of the game. Actually this is a single way to check if game is started.
 - **stop** - Stops the game. Players will be returned to their previous spawnpoint. Doesn't work when game is innactive.
 - **restart** - Initiates **[stop]** and then **[start]** command.
