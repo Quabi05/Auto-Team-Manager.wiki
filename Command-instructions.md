@@ -1,5 +1,5 @@
 # Welcome to the Auto Team Manager wiki!
-_You may wanted to see full logic of commands that exist in the mod. If so, go here:_ s
+_You may wanted to see full logic of commands that exist in the mod. If so, go here:_ https://github.com/Quabi05/Auto-Team-Manager/wiki/Command-Reference
 
 ### Instructions in numbered order:
 
