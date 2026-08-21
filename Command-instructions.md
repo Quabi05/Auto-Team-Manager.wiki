@@ -54,9 +54,7 @@ Displays the team selection menu for a specific player. Works only if the game i
 * auto-balance-enabled = false
 * max-team-difference = 2
 * game-start-mode = RESPAWN
+* kit-reissue-mode = STANDART
 * allow-esc-team-menu = false
 * allow-esc-kit-menu = false
 * allow-hotkey-menu = false
-
-
-  
