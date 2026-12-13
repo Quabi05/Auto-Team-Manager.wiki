@@ -1,4 +1,4 @@
-Welcome to the Auto Team Manager wiki!
+Welcome to the Auto Team Manager wiki! Last update for version: 1.1.0.
 
 Instructions for all commands: https://github.com/Quabi05/Auto-Team-Manager/wiki/Command-instructions
 
